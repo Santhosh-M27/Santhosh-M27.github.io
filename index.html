@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santhosh M | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    backdrop-filter:blur(10px);
+    background:rgba(0,0,0,0.3);
+}
+
+header h1{
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    position:relative;
+}
+
+nav a::after{
+    content:'';
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#00ffe5;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    min-height:90vh;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h2{
+    font-size:45px;
+}
+
+.hero-text span{
+    color:#00ffe5;
+}
+
+.hero-text p{
+    margin-top:15px;
+    color:#ddd;
+}
+
+.hero-btn{
+    margin-top:25px;
+    padding:12px 28px;
+    border:none;
+    background:#00ffe5;
+    color:black;
+    font-weight:bold;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    transform:scale(1.05);
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    margin-top:25px;
+    backdrop-filter:blur(15px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,255,229,0.2);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.skills span{
+    display:inline-block;
+    padding:8px 15px;
+    margin:8px;
+    border-radius:20px;
+    background:rgba(0,255,229,0.2);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.4);
+}
+
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Santhosh M</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Hello, I'm <span>Santhosh M</span></h2>
+        <p>Pre-Final Year Computer Science Engineering Student | Aspiring Software Developer</p>
+        <a href="#contact"><button class="hero-btn">Let's Connect</button></a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            Pre-final year Computer Science Engineering student with strong foundation in 
+            Java, Python, SQL and Web Technologies. Passionate about Artificial Intelligence, 
+            Full Stack Development and solving real-world problems using technology.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>B.E - Computer Science Engineering</h3>
+            <p>Panimalar Engineering College (3rd Year)</p>
+        </div>
+        <div class="card">
+            <h3>HSC - 90.16%</h3>
+            <p>Kalaivani Matric Hr Sec School (2023)</p>
+        </div>
+        <div class="card">
+            <h3>SSLC</h3>
+            <p>Kalaivani Matric Hr Sec School (2021)</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card skills">
+        <span>Java</span>
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>MySQL</span>
+        <span>VS Code</span>
+        <span>Eclipse</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Bi-Directional Sign Language Translation Using AI</h3>
+        <p>
+            Developed a real-time AI-based system using CNN and LSTM models.
+            Implemented sign-to-text/speech and text/speech-to-sign modules using
+            Python, OpenCV, TensorFlow and NLP techniques.
+        </p>
+    </div>
+</section>
+<section id="internships">
+    <h2>Internships</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Full Stack Web Development Intern</h3>
+            <p>
+                Worked on front-end and back-end development to build responsive and dynamic web applications.
+                Gained hands-on experience in designing user interfaces, database integration,
+                and improving application performance.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p><strong>Phone:</strong> +91 8825639769</p>
+        <p><strong>Email:</strong> viveksanthosh27@gmail.com</p>
+        <p><strong>Location:</strong> Villupuram, Tamil Nadu</p>
+        <p><strong>LinkedIn:</strong> 
+            <a href="https://www.linkedin.com/in/santhosh-murugaiyan-705066328" target="_blank" style="color:#00ffe5;">
+                View Profile
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Santhosh M | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
